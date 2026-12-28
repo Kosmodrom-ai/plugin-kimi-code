@@ -1,0 +1,34 @@
+{
+  "name": "kosmodrom",
+  "version": "1.0.0",
+  "description": "Kosmodrom task tracker in Kimi Code: projects, features, tasks, bugs, team chats and code context through the Kosmodrom MCP server.",
+  "author": "SOFTARTEL LIMITED",
+  "homepage": "https://www.kosmodrom.ai/en/",
+  "repository": "https://github.com/Kosmodrom-ai/plugin-kimi-code",
+  "license": "MIT",
+  "keywords": [
+    "kosmodrom",
+    "task-tracker",
+    "project-management",
+    "mcp",
+    "tasks",
+    "bugs"
+  ],
+  "interface": {
+    "displayName": "Kosmodrom",
+    "shortDescription": "Task tracker via MCP",
+    "longDescription": "Connects Kimi Code to Kosmodrom, a task tracker for product teams, through the Kosmodrom MCP server. Read and update projects, features, tasks and bugs, work with team chats, worklogs and agent memory, and inspect product repositories on behalf of the signed-in user.",
+    "developerName": "SOFTARTEL LIMITED",
+    "websiteURL": "https://www.kosmodrom.ai/en/"
+  },
+  "mcpServers": {
+    "kosmodrom": {
+      "url": "https://mcp.kosmodrom.ai"
+    },
+    "kosmodrom-token": {
+      "url": "https://mcp-pat.kosmodrom.ai",
+      "bearerTokenEnvVar": "KOSMODROM_TOKEN",
+      "enabled": false
+    }
+  }
+}
