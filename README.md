@@ -21,7 +21,7 @@ Install the plugin from GitHub and reload (or open a new session):
 /plugins info kosmodrom
 ```
 
-Then connect the `kosmodrom` server and sign in to Kosmodrom via OAuth (no token is required).
+Then connect the `kosmodrom` server and sign in to Kosmodrom via OAuth (no token is required). On Windows, if the auto-opened browser tab shows `invalid_request` (missing `client_id` / `redirect_uri`), open the full URL printed in the terminal instead.
 
 To use a personal access token instead:
 1. Set the `KOSMODROM_TOKEN` environment variable.
@@ -58,4 +58,4 @@ Deleting data and releasing versions happen only at the user's explicit request.
 /plugins info kosmodrom
 ```
 
-Для входа через OAuth подключите сервер `kosmodrom` (`https://mcp.kosmodrom.ai`), токен не нужен. Для входа по персональному токену задайте переменную окружения `KOSMODROM_TOKEN` (токен из профиля Космодрома, вкладка «AI Агенты»), включите сервер `kosmodrom-token` (`https://mcp-pat.kosmodrom.ai`) в `/plugins` и выполните `/reload`. По умолчанию `kosmodrom-token` выключен и не мешает OAuth.
+Для входа через OAuth подключите сервер `kosmodrom` (`https://mcp.kosmodrom.ai`), токен не нужен. На Windows, если автоматически открытая вкладка показывает `invalid_request`, откройте полную ссылку из терминала вручную. Для входа по персональному токену задайте переменную окружения `KOSMODROM_TOKEN` (токен из профиля Космодрома, вкладка «AI Агенты»), включите сервер `kosmodrom-token` (`https://mcp-pat.kosmodrom.ai`) в `/plugins` и выполните `/reload`. По умолчанию `kosmodrom-token` выключен и не мешает OAuth.
