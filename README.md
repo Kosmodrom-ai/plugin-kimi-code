@@ -40,7 +40,7 @@ Deleting data and releasing versions happen only at the user's explicit request.
 - [Grok Build (formerly Cursor)](https://github.com/Kosmodrom-ai/plugin-cursor)
 - [VS Code & GitHub Copilot CLI](https://github.com/Kosmodrom-ai/plugin-vscode)
 - [Claude Code](https://github.com/Kosmodrom-ai/plugin-claude-code)
-- [Gemini CLI](https://github.com/Kosmodrom-ai/plugin-gemini)
+- [Google Antigravity](https://github.com/Kosmodrom-ai/plugin-antigravity)
 - [ChatGPT and Codex](https://github.com/Kosmodrom-ai/plugin-chatgpt)
 
 ## License
